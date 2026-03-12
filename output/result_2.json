@@ -1,0 +1,8 @@
+{
+  "prompt": "Please format your response using Markdown with lists",
+  "method": "rule_based",
+  "details": {
+    "pattern": "markdown",
+    "structure_info": " with lists"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "prompt": "Please answer the following question",
+  "method": "rule_based",
+  "details": {
+    "pattern": "qa",
+    "format": " Q&A format"
+  }
+}

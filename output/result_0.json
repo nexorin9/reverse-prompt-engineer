@@ -1,0 +1,8 @@
+{
+  "prompt": "Please output a valid JSON object (e.g., {\"key\": \"value\"})",
+  "method": "rule_based",
+  "details": {
+    "pattern": "json",
+    "structure_info": " (e.g., {\"key\": \"value\"})"
+  }
+}
